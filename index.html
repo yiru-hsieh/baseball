@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 棒球草地音樂季 × 統一獅猛獅限定版</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Impact&family=Black+Ops+One&family=Noto+Sans+TC:wght=500;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        unilionsOrange: '#FF6600', /* 統一獅經典猛獅橘 */
+                        unilionsBlack: '#111111',  /* 雷霆黑 */
+                        grassGreen: '#1E4620',     /* 壓低明度硬派草地綠 */
+                        stitchRed: '#BE3144',      /* 縫線紅 */
+                        creamWhite: '#FFFEEA',     /* 復古奶油白 */
+                    },
+                    fontFamily: {
+                        heavySports: ['Impact', '"Black Ops One"', '"Noto Sans TC"', 'sans-serif'],
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 復古美式漫畫網格與美式運動風斜線 */
+        .hardcore-bg {
+            position: relative;
+            background-color: #FFFEEA;
+        }
+        .hardcore-bg::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            opacity: 0.12;
+            pointer-events: none;
+            background-image: 
+                radial-gradient(#FF6600 1px, transparent 0),
+                radial-gradient(#111111 1px, #FFFEEA 0);
+            background-size: 24px 24px;
+            background-position: 0 0, 12px 12px;
+        }
+        .slash-deco {
+            clip-path: polygon(0 0, 100% 3%, 100% 100%, 0 97%);
+        }
+        .slash-deco-reverse {
+            clip-path: polygon(0 3%, 100% 0, 100% 97%, 0 100%);
+        }
+    </style>
+</head>
+<body class="hardcore-bg text-unilionsBlack font-sans antialiased overflow-x-hidden">
+
+    <nav class="sticky top-0 z-50 bg-unilionsBlack text-creamWhite border-b-8 border-unilionsOrange shadow-[0_4px_0_0_rgba(190,49,68,1)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-3 transform -rotate-1">
+                    <div class="flex items-center justify-center w-14 h-14 bg-white border-4 border-unilionsOrange rounded-none overflow-hidden shadow-[4px_4px_0_0_#111111]">
+                        <img src="https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1ZgT2H.img?w=768&h=768&m=6" alt="Lions Logo" class="w-full h-full object-cover scale-110">
+                    </div>
+                    <span class="font-heavySports font-black text-2xl sm:text-3xl tracking-tighter text-white uppercase italic bg-grassGreen px-3 py-1 border-2 border-white">
+                        2026 棒球草地音樂季
+                    </span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6 font-black tracking-wide">
+                    <a href="#highlights" class="hover:text-unilionsOrange transition-colors uppercase text-lg">活動亮點</a>
+                    <a href="#lineup" class="hover:text-unilionsOrange transition-colors uppercase text-lg">演出陣容</a>
+                    <a href="#faq" class="hover:text-unilionsOrange transition-colors uppercase text-lg">注意事項</a>
+                    <a href="#transit" class="hover:text-unilionsOrange transition-colors uppercase text-lg">交通資訊</a>
+                    <a href="#tickets" class="bg-unilionsOrange text-white px-6 py-2.5 border-4 border-white font-heavySports text-xl italic uppercase tracking-widest hover:bg-white hover:text-unilionsOrange hover:border-unilionsOrange transition-all transform hover:-translate-y-1 shadow-[4px_4px_0_0_#FFF]">立即購票</a>
+                </div>
+                <div class="md:hidden">
+                    <a href="#tickets" class="bg-unilionsOrange text-white px-4 py-2 border-2 border-white font-heavySports text-sm italic">立即購票</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative bg-zinc-950 text-creamWhite overflow-hidden min-h-[90vh] flex items-center justify-center border-b-8 border-unilionsBlack">
+        <div class="absolute inset-0 z-0 bg-cover bg-center opacity-40 grayscale contrast-125 scale-105" style="background-image: url('https://images.unsplash.com/photo-1544045561-3974a6226f5d?auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-unilionsBlack via-unilionsBlack/50 to-unilionsOrange/40 z-0"></div>
+        
+        <div class="relative z-10 max-w-5xl mx-auto text-center px-4 py-20 flex flex-col items-center">
+            <span class="inline-block bg-unilionsOrange text-white font-heavySports text-xl md:text-2xl px-8 py-2 border-4 border-white transform -rotate-3 mb-8 shadow-[6px_6px_0_0_#111111] tracking-widest uppercase animate-pulse">
+                🦁 UNILIONS SPECIAL EDITION 2026 🦁
+            </span>
+            <h1 class="font-heavySports font-black text-6xl md:text-9xl tracking-tighter mb-6 uppercase italic text-transparent bg-clip-text bg-gradient-to-b from-white via-stone-200 to-stone-400 drop-shadow-[8px_8px_0_0_#FF6600]">
+                當全壘打遇上重低音
+            </h1>
+            <p class="text-xl md:text-3xl font-extrabold mb-12 max-w-3xl mx-auto text-creamWhite bg-unilionsBlack/80 px-6 py-3 border-l-8 border-unilionsOrange italic">
+                2026 最熱血的草地音樂盛宴，大橘為重，全面獅吼！球場見！
+            </p>
+            
+            <div id="tickets" class="w-full max-w-md">
+                <button class="w-full bg-unilionsOrange text-white font-heavySports text-3xl md:text-4xl px-12 py-6 border-4 border-unilionsBlack shadow-[8px_8px_0_0_#1E4620] hover:bg-white hover:text-unilionsOrange transition-all transform hover:-translate-x-1 hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-[2px_2px_0_0_#000] uppercase tracking-wider italic">
+                    🔥 猛獅搶票 ROAR!! 🔥
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="highlights" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-20 transform -rotate-1">
+            <h2 class="font-heavySports font-black text-5xl md:text-7xl text-white uppercase tracking-tight bg-unilionsBlack inline-block border-4 border-unilionsOrange px-8 py-3 shadow-[8px_8px_0_0_#BE3144]">
+                猛獅狂歡指南
+            </h2>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="bg-white p-8 border-4 border-unilionsBlack shadow-[10px_10px_0_0_#1E4620] transition-all transform hover:-translate-y-2 relative overflow-hidden group">
+                <div class="absolute right-[-20px] top-[-20px] text-9xl opacity-10 font-heavySports select-none group-hover:scale-125 transition-transform">01</div>
+                <div class="text-6xl mb-6 transform group-hover:rotate-12 transition-transform">🧺</div>
+                <h3 class="font-heavySports font-black text-3xl text-grassGreen mb-4 uppercase italic tracking-wide">外野草地野餐</h3>
+                <p class="text-stone-700 text-lg font-bold leading-relaxed">帶上你的野餐墊，在寬闊的外野草地近距離感受一號隊友的音牆震撼。</p>
+            </div>
+            <div class="bg-white p-8 border-4 border-unilionsBlack shadow-[10px_10px_0_0_#FF6600] transition-all transform hover:-translate-y-2 relative overflow-hidden group">
+                <div class="absolute right-[-20px] top-[-20px] text-9xl opacity-10 font-heavySports select-none group-hover:scale-125 transition-transform">02</div>
+                <div class="text-6xl mb-6 transform group-hover:rotate-12 transition-transform">🌭</div>
+                <h3 class="font-heavySports font-black text-3xl text-unilionsOrange mb-4 uppercase italic tracking-wide">球場美食市集</h3>
+                <p class="text-stone-700 text-lg font-bold leading-relaxed">精選在地啤酒、美式熱狗，與黑橋牌香腸等球場限定隱藏版美食。</p>
+            </div>
+            <div class="bg-white p-8 border-4 border-unilionsBlack shadow-[10px_10px_0_0_#BE3144] transition-all transform hover:-translate-y-2 relative overflow-hidden group">
+                <div class="absolute right-[-20px] top-[-20px] text-9xl opacity-10 font-heavySports select-none group-hover:scale-125 transition-transform">03</div>
+                <div class="text-6xl mb-6 transform group-hover:rotate-12 transition-transform">🎸</div>
+                <h3 class="font-heavySports font-black text-3xl text-stitchRed mb-4 uppercase italic tracking-wide">不插電表演</h3>
+                <p class="text-stone-700 text-lg font-bold leading-relaxed">在投手丘中心，感受最純粹、最打動獅吼魂的聲線繞樑。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="lineup" class="py-24 bg-unilionsBlack text-creamWhite slash-deco relative z-10 my-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="text-center mb-20 transform rotate-2">
+                <h2 class="font-heavySports font-black text-5xl md:text-7xl text-unilionsBlack uppercase tracking-tighter bg-unilionsOrange inline-block border-4 border-white px-10 py-4 shadow-[8px_8px_0_0_#BE3144]">
+                    強獅壓陣 LINEUP
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+    
+    <div class="group relative overflow-hidden border-4 border-white bg-zinc-900 aspect-[3/4] shadow-[8px_8px_0_0_#FF6600] cursor-pointer">
+        <img src="https://imgs.tsna.com/article/1726319781_nF8ws.jpg" alt="搖滾全壘打" class="w-full h-full object-cover transition-transform duration-500 filter grayscale contrast-200 group-hover:scale-110 group-hover:grayscale-0">
+        <div class="absolute inset-0 bg-gradient-to-t from-unilionsOrange via-unilionsOrange/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+            <h4 class="font-heavySports font-black text-4xl mb-2 italic uppercase tracking-tighter text-white">搖滾全壘打</h4>
+            <p class="bg-black text-white px-4 py-1.5 rounded-none text-md font-black inline-block self-start border-2 border-white">STAGE TIME: 16:00 - 17:00</p>
+        </div>
+    </div>
+
+    <div class="group relative overflow-hidden border-4 border-white bg-zinc-900 aspect-[3/4] shadow-[8px_8px_0_0_#FF6600] cursor-pointer">
+        <img src="https://www.uni-lions.com.tw/upload/background/17729294472723d092b63885e0d7c260cc007e8b9d.webp" alt="萊恩樂團" class="w-full h-full object-cover transition-transform duration-500 filter grayscale contrast-200 group-hover:scale-110 group-hover:grayscale-0">
+        <div class="absolute inset-0 bg-gradient-to-t from-unilionsOrange via-unilionsOrange/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+            <h4 class="font-heavySports font-black text-4xl mb-2 italic uppercase tracking-tighter text-white">萊恩樂團</h4>
+            <p class="bg-black text-white px-4 py-1.5 rounded-none text-md font-black inline-block self-start border-2 border-white">STAGE TIME: 17:30 - 18:30</p>
+        </div>
+    </div>
+
+    <div class="group relative overflow-hidden border-4 border-white bg-zinc-900 aspect-[3/4] shadow-[8px_8px_0_0_#FF6600] cursor-pointer">
+        <img src="https://cdn2.ettoday.net/images/5345/d5345528.jpg" alt="DJ 投手丘" class="w-full h-full object-cover transition-transform duration-500 filter grayscale contrast-200 group-hover:scale-110 group-hover:grayscale-0">
+        <div class="absolute inset-0 bg-gradient-to-t from-unilionsOrange via-unilionsOrange/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+            <h4 class="font-heavySports font-black text-4xl mb-2 italic uppercase tracking-tighter text-white">DJ 投手丘</h4>
+            <p class="bg-black text-white px-4 py-1.5 rounded-none text-md font-black inline-block self-start border-2 border-white">STAGE TIME: 19:00 - 20:00</p>
+        </div>
+    </div>
+
+    <div class="group relative overflow-hidden border-4 border-white bg-zinc-900 aspect-[3/4] shadow-[8px_8px_0_0_#FF6600] cursor-pointer">
+        <img src="https://img.yec.tw/cl/api/res/1.2/LEo8lOQGpWt24.DW1V6lvw--/YXBwaWQ9eXR3YXVjdGlvbnNlcnZpY2U7aD04MDA7cT04NTtyb3RhdGU9YXV0bzt3PTgwMA--/https://img.yec.tw/ob/image/c2a8683f-e083-4614-a382-7b2d4bb4db4d.jpg" alt="Uni-Girls 隊魂" class="w-full h-full object-cover object-right transition-transform duration-500 filter grayscale contrast-200 group-hover:scale-110 group-hover:grayscale-0">
+        <div class="absolute inset-0 bg-gradient-to-t from-unilionsOrange via-unilionsOrange/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+            <h4 class="font-heavySports font-black text-4xl mb-2 italic uppercase tracking-tighter text-white">Uni-Girls 隊魂</h4>
+            <p class="bg-black text-white px-4 py-1.5 rounded-none text-md font-black inline-block self-start border-2 border-white">STAGE TIME: 20:30 - 22:00</p>
+        </div>
+    </div>
+
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-24 max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-16">
+            <h2 class="font-heavySports font-black text-5xl md:text-6xl text-white uppercase tracking-tight bg-unilionsOrange inline-block border-4 border-unilionsBlack px-8 py-3 shadow-[6px_6px_0_0_#000]">
+                一號隊友須知 FAQ
+            </h2>
+        </div>
+
+        <div class="space-y-6">
+            <div class="border-4 border-unilionsBlack bg-white shadow-[6px_6px_0_0_#000] overflow-hidden">
+                <button onclick="toggleAccordion(1)" class="w-full flex justify-between items-center p-6 text-left font-black text-xl text-unilionsBlack bg-white hover:bg-zinc-100 transition-colors">
+                    <span class="flex items-center"><span class="text-unilionsOrange mr-3">Q1.</span> 可以攜帶球棒進場嗎？</span>
+                    <span id="icon-1" class="font-heavySports text-2xl text-unilionsOrange transition-transform">+</span>
+                </button>
+                <div id="content-1" class="hidden p-6 border-t-4 border-unilionsBlack bg-amber-50 text-stone-800 font-bold text-lg leading-relaxed">
+                    不行！為維護現場安全，<strong class="text-unilionsOrange underline decoration-2">嚴禁攜帶球棒等硬質運動器材</strong>進場。但歡迎帶上你的「猛獅加油應援手套」與應援毛巾，現場跟著節奏一起獅吼揮舞！
+                </div>
+            </div>
+
+            <div class="border-4 border-unilionsBlack bg-white shadow-[6px_6px_0_0_#000] overflow-hidden">
+                <button onclick="toggleAccordion(2)" class="w-full flex justify-between items-center p-6 text-left font-black text-xl text-unilionsBlack bg-white hover:bg-zinc-100 transition-colors">
+                    <span class="flex items-center"><span class="text-unilionsOrange mr-3">Q2.</span> 下雨配套方案？</span>
+                    <span id="icon-2" class="font-heavySports text-2xl text-unilionsOrange transition-transform">+</span>
+                </button>
+                <div id="content-2" class="hidden p-6 border-t-4 border-unilionsBlack bg-amber-50 text-stone-800 font-bold text-lg leading-relaxed">
+                    狂獅不畏風雨！若遇小雨活動照常轟炸，現場將發放限定環保雨衣。如遇暴雨等不可抗力天災，將依規定延期，配套退票機制會同步炸裂公告。
+                </div>
+            </div>
+
+            <div class="border-4 border-unilionsBlack bg-white shadow-[6px_6px_0_0_#000] overflow-hidden">
+                <button onclick="toggleAccordion(3)" class="w-full flex justify-between items-center p-6 text-left font-black text-xl text-unilionsBlack bg-white hover:bg-zinc-100 transition-colors">
+                    <span class="flex items-center"><span class="text-unilionsOrange mr-3">Q3.</span> 活動何時開放入場？</span>
+                    <span id="icon-3" class="font-heavySports text-2xl text-unilionsOrange transition-transform">+</span>
+                </button>
+                <div id="content-3" class="hidden p-6 border-t-4 border-unilionsBlack bg-amber-50 text-stone-800 font-bold text-lg leading-relaxed">
+                    下午 14:00 準時開放驗票安檢，橘色美食市集同步開張！強烈建議提早開拔到場，搶佔外野最核心的音牆第一排野餐陣地！
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="transit" class="py-24 bg-grassGreen text-white border-t-8 border-unilionsBlack slash-deco-reverse">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="text-center mb-16 transform -rotate-1">
+                <h2 class="font-heavySports font-black text-5xl md:text-7xl text-white uppercase tracking-tighter bg-unilionsBlack inline-block border-4 border-unilionsOrange px-8 py-3 shadow-[8px_8px_0_0_#BE3144]">
+                    攻佔臺南球場交通
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-stretch">
+                <div class="bg-white p-6 border-4 border-unilionsBlack shadow-[10px_10px_0_0_#000] flex flex-col justify-between items-center text-center">
+                    <div class="w-full h-80 overflow-hidden border-4 border-unilionsBlack shadow-[6px_6px_0_0_#FF6600]">
+                        <img src="https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1ZgT2H.img?w=768&h=768&m=6" alt="萊恩帶路" class="w-full h-full object-cover">
+                    </div>
+                    <p class="font-heavySports text-unilionsBlack font-black text-2xl italic tracking-wider mt-6">🔥 萊恩直球帶路，球場不迷路！</p>
+                </div>
+
+                <div class="flex flex-col justify-between bg-unilionsBlack p-8 border-4 border-white shadow-[10px_10px_0_0_#FF6600]">
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="font-heavySports text-2xl text-unilionsOrange flex items-center mb-3 uppercase tracking-wider">⚡ 猛獅接駁專車</h4>
+                            <ul class="space-y-2 text-stone-300 font-bold text-lg">
+                                <li class="flex items-center"><span class="text-white mr-2">▶</span> 進場班次：13:30 - 17:00 (每 15 分鐘密集發車)</li>
+                                <li class="flex items-center"><span class="text-white mr-2">▶</span> 散場班次：21:30 - 23:00 (全面滿載即刻發車)</li>
+                                <li class="flex items-center"><span class="text-white mr-2">▶</span> 接駁陣地：台南火車站 ➔ 臺南市立棒球場正門</li>
+                            </ul>
+                        </div>
+                        <div class="border-t-2 border-stone-800 my-4"></div>
+                        <div>
+                            <h4 class="font-heavySports text-2xl text-unilionsOrange flex items-center mb-3 uppercase tracking-wider">⚡ 球場周邊停車</h4>
+                            <p class="text-stone-300 font-bold text-base leading-relaxed">
+                                球場附設停車場及體育公園周邊備有臨時車位，當日憑音樂季門票可享停放折抵。但活動期間南門路及健康路人潮預計擠爆，<span class="text-unilionsOrange underline font-black">強烈建議一號隊友搭乘大眾運輸或接駁專車</span>，一起節能兼熱血！
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-unilionsBlack text-stone-500 py-16 border-t-8 border-unilionsOrange text-center relative z-20">
+        <div class="max-w-7xl mx-auto px-4 space-y-8">
+            <div class="flex justify-center space-x-8">
+                <a href="#" class="bg-zinc-900 border-2 border-stone-700 p-4 font-heavySports text-white italic text-lg tracking-wider hover:bg-unilionsOrange hover:border-white transition-all transform hover:-translate-y-1">UNILIONS FB</a>
+                <a href="#" class="bg-zinc-900 border-2 border-stone-700 p-4 font-heavySports text-white italic text-lg tracking-wider hover:bg-unilionsOrange hover:border-white transition-all transform hover:-translate-y-1">UNILIONS IG</a>
+            </div>
+            <div class="text-sm font-bold tracking-widest text-stone-400 space-y-2">
+                <p class="text-lg text-white font-heavySports tracking-widest italic">PRODUCED BY 統一 7-ELEVEn 獅 × 2026 棒球草地音樂季組委會</p>
+                <p>© 2026 棒球草地音樂季 BASEBALL & GRASS MUSIC FESTIVAL. ALL RIGHTS RESERVED. LIONS ROAR!</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleAccordion(id) {
+            const content = document.getElementById(`content-${id}`);
+            const icon = document.getElementById(`icon-${id}`);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.textContent = '−';
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.textContent = '+';
+                icon.classList.remove('rotate-180');
+            }
+        }
+    </script>
+</body>
+</html>
